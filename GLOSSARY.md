@@ -20,3 +20,12 @@ _Evite_: artigo, página
 _Evite_: correção (sugere que o revisor corrige)
 
 **Aprovação**: o fim da revisão de um post. Só depois dela o autor remove o `draft` e o post é publicado.
+
+**Concluído**: o estado de um **Conceito** que cumpre três condições, em qualquer ordem: meta de exercícios da fonte principal batida, implementação conferida contra uma referência (quando aplicável) e **Post** com **Aprovação**.
+_Evite_: terminado, feito, visto
+
+**Travado**: o estado de um **Conceito** que passou do dobro da estimativa de tempo sem ficar **Concluído**.
+_Evite_: atrasado, bloqueado
+
+**Revisita**: voltar a praticar um **Conceito** já **Concluído**, só com exercícios e sem **Post**. Uma revisita não conta como **Conceito**.
+_Evite_: reforço, revisão (a **Revisão** é a leitura de um **Rascunho**)
