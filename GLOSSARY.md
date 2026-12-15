@@ -14,12 +14,12 @@ _Evite_: roadmap, ementa
 **Post**: o texto publicado no blog que explica um conceito. Em PT-BR.
 _Evite_: artigo, página
 
-**Rascunho**: um post marcado com `draft: true`; existe no repositório mas não é publicado.
+**Rascunho**: um post marcado com `draft: true`. Pode ser lido por quem tem o link, mas fica fora das listagens, do RSS e da busca do blog.
 
 **Revisão**: a leitura crítica de um rascunho feita pelo Claude no chat, em três eixos e nesta prioridade: correção matemática/técnica, clareza didática, português e estilo. A revisão aponta problemas e faz perguntas; nunca reescreve o post.
 _Evite_: correção (sugere que o revisor corrige)
 
-**Aprovação**: o fim da revisão de um post. Só depois dela o autor remove o `draft` e o post é publicado.
+**Aprovação**: o fim da revisão de um post. Só depois dela o autor remove o `draft` e o post é publicado, ou seja, passa a ser listado no blog.
 
 **Concluído**: o estado de um **Conceito** que cumpre três condições, em qualquer ordem: meta de exercícios da fonte principal batida, implementação conferida contra uma referência (quando aplicável) e **Post** com **Aprovação**.
 _Evite_: terminado, feito, visto
