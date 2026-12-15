@@ -42,8 +42,10 @@ responder basta, mudar o texto é opcional.
 - Refaça contas e derivações de forma independente.
 - Rode os blocos NumPy e compare com a referência que o post declara
   (`numpy.linalg`, derivada numérica, resultado do livro).
+- Se existir `study/<slug>/`, rode cada script com `uv run`: a
+  conferência contra a referência está dentro dele.
 - **bloqueia**: erro matemático ou técnico; código que não confere com
-  a referência.
+  a referência; script de `study/<slug>/` que falha.
 
 ### 2. Didática
 
@@ -77,7 +79,8 @@ Fora da regra: **bloqueia**.
 - Pergunte se a meta de exercícios da fonte principal foi batida
   (≥ 80% no gabarito ou "Proficiente" no Khan).
 - A partir do Módulo 1: o post diz contra qual referência o código foi
-  checado, ou declara que o conceito não tem nada computável.
+  checado, com link para `study/<slug>/` no GitHub, ou declara que o
+  conceito não tem nada computável.
 - Sem resposta ou sem declaração: **bloqueia**.
 
 ## Formato do feedback no chat
