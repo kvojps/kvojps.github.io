@@ -1,7 +1,7 @@
 # Revisão de post
 
 Checklist para quando o autor pede "revisa o post X". Termos em
-`GLOSSARY.md` (Rascunho, Revisão, Aprovação, Concluído).
+`GLOSSARY.md` (Rascunho, Revisão, Aprovação, Concluído, Travado).
 
 ## Regra de ouro
 
@@ -17,6 +17,10 @@ apontada, dizendo o que confunde.
   que ele declarou prontos e não cobre o que falta.
 - Leia os posts já aprovados do mesmo módulo e do anterior, para
   conferir pré-requisitos e notação.
+- Leia a linha do conceito em `study/PROGRESS.md`. Se o Início já
+  passou de 3 semanas (4 no Módulo 0), avise no Resumo que o conceito
+  está Travado. O aviso não bloqueia a Aprovação. Nunca edite o
+  registro: quem o atualiza é o autor.
 - Comece do zero: não há registro de Revisões anteriores. O texto atual
   é a fonte da verdade. Se o autor contestar um ponto, reavalie.
 
@@ -98,5 +102,6 @@ Um Rascunho parcial é sempre "não pronto".
 
 Declare **"Aprovado"** só quando o post está completo, não sobra item
 **bloqueia** aberto e toda pergunta foi respondida. Depois disso o
-autor remove o `draft` e atualiza a `date` no mesmo commit. Você nunca
+autor remove o `draft`, atualiza a `date` e marca o conceito como
+Concluído em `study/PROGRESS.md` no mesmo commit. Você nunca
 remove o `draft`.

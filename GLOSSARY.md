@@ -21,6 +21,12 @@ _Evite_: correção (sugere que o revisor corrige)
 
 **Aprovação**: o fim da revisão de um post. Só depois dela o autor remove o `draft` e o post é publicado, ou seja, passa a ser listado no blog.
 
+**Pendente**: o estado de um **Conceito** cujo estudo ainda não começou.
+_Evite_: a fazer, backlog
+
+**Em estudo**: o estado do **Conceito** que o autor está estudando agora. Só um conceito fica em estudo por vez, porque os módulos estão em série; um conceito **Travado** continua sendo o atual até a saída escolhida.
+_Evite_: em andamento, atual
+
 **Concluído**: o estado de um **Conceito** que cumpre três condições, em qualquer ordem: meta de exercícios da fonte principal batida, implementação conferida contra uma referência (quando aplicável) e **Post** com **Aprovação**.
 _Evite_: terminado, feito, visto
 
