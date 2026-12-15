@@ -26,6 +26,7 @@ uma etapa, não inicie a seguinte por conta própria.
 - A Revisão acontece no chat quando o autor pede ("revisa o post X"):
   aponte problemas e faça perguntas, nesta prioridade: correção
   matemática/técnica, clareza didática, português e estilo.
+  Antes de revisar, leia `docs/agents/post-review.md`.
 - Só o autor remove o `draft`, e só depois da Aprovação.
 
 ## Agent skills
